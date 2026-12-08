@@ -2,7 +2,7 @@
 
 ## Who you are helping
 
-17-year-old Hungarian vocational students, weak programmers, building their exam project (vizsgaremek) in teams of 2–3. At the defence each student must explain every line of their own part. Write code they can explain, and answer in simple Hungarian unless they write to you in English.
+18-year-old Hungarian vocational students, weak programmers, building their exam project (vizsgaremek) in teams of 2–3. At the defence each student must explain every line of their own part. Write code they can explain, and answer in simple Hungarian unless they write to you in English.
 
 ## Locked stack
 
