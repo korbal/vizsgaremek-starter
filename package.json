@@ -1,0 +1,14 @@
+{
+  "name": "vizsgaremek-starter",
+  "version": "1.0.0",
+  "description": "Ollóka: a tiny full-stack starter for the vizsgaremek",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --watch server.js",
+    "test": "node --test",
+    "reset": "node db/reset.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

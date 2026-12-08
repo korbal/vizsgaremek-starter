@@ -1,0 +1,45 @@
+<!-- Owner: Példa Zsófia. Feature: szolgáltatások. Her files: routes/szolgaltatasok.js, public/szolgaltatasok.html, public/szolgaltatasok.js -->
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Szolgáltatások – Ollóka</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="index.html">← Főoldal</a>
+  <h1>Szolgáltatások</h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Szolgáltatás</th>
+        <th>Ár</th>
+        <th>Idő</th>
+        <th></th> <!-- the delete buttons -->
+      </tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <p id="message" aria-live="polite"></p>
+
+  <h2>Új szolgáltatás</h2>
+  <!-- Each input's id is the column name it goes into. -->
+  <form id="form">
+    <label for="nev">Név</label>
+    <input id="nev" required>
+
+    <label for="ar">Ár (Ft)</label>
+    <input id="ar" type="number" min="1" required>
+
+    <label for="perc">Időtartam (perc)</label>
+    <input id="perc" type="number" min="1" required>
+
+    <button type="submit">Hozzáadás</button>
+  </form>
+
+  <script src="szolgaltatasok.js"></script>
+</body>
+</html>

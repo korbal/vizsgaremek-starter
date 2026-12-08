@@ -1,0 +1,45 @@
+<!-- Owner: Minta Péter. Feature: foglalások. His files: routes/foglalasok.js, public/foglalasok.html, public/foglalasok.js -->
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Foglalások – Ollóka</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="index.html">← Főoldal</a>
+  <h1>Foglalások</h1>
+
+  <table>
+    <thead>
+      <tr>
+        <th>Időpont</th>
+        <th>Ügyfél</th>
+        <th>Szolgáltatás</th>
+        <th></th> <!-- the delete buttons -->
+      </tr>
+    </thead>
+    <tbody id="rows"></tbody>
+  </table>
+
+  <p id="message" aria-live="polite"></p>
+
+  <h2>Új foglalás</h2>
+  <!-- Each input's id is the column name it goes into. -->
+  <form id="form">
+    <label for="szolgaltatas_id">Szolgáltatás</label>
+    <select id="szolgaltatas_id" required></select> <!-- foglalasok.js fills it -->
+
+    <label for="ugyfel_nev">Ügyfél neve</label>
+    <input id="ugyfel_nev" required>
+
+    <label for="kezdes">Időpont</label>
+    <input id="kezdes" type="datetime-local" required>
+
+    <button type="submit">Foglalás</button>
+  </form>
+
+  <script src="foglalasok.js"></script>
+</body>
+</html>

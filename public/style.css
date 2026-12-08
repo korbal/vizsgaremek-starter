@@ -1,0 +1,121 @@
+/* Shared by the whole team: every page uses this file.
+   Mobile first: these rules are for a phone. The @media part at the
+   bottom only adds what a wide screen needs. */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 16px;
+  font-family: system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.5;
+  color: #222;
+  background: #fafafa;
+}
+
+h1 {
+  font-size: 1.6rem;
+  margin: 8px 0 16px;
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin: 24px 0 4px;
+}
+
+a {
+  color: #1a5fb4;
+}
+
+/* Tables: full width, a line under each row. */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+th,
+td {
+  text-align: left;
+  vertical-align: middle;
+  padding: 8px 4px;
+  border-bottom: 1px solid #ddd;
+}
+
+th {
+  border-bottom: 2px solid #bbb;
+}
+
+/* Forms: one field under the other, big enough for a finger. */
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+input,
+select {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  font: inherit;
+  font-size: 16px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  background: white;
+}
+
+button {
+  font: inherit;
+  font-size: 16px;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 6px;
+  background: #1a5fb4;
+  color: white;
+  cursor: pointer;
+}
+
+form button {
+  width: 100%;
+  margin-top: 16px;
+}
+
+/* The delete button in each row: smaller, red. */
+td button {
+  padding: 6px 10px;
+  font-size: 14px;
+  background: #c01c28;
+}
+
+/* The message under the table ("Mentve", "Törölve", or the error). */
+#message {
+  min-height: 1.5em;
+  margin: 8px 0;
+  font-weight: 600;
+}
+
+/* The big links on the home page. */
+.big-link {
+  display: block;
+  margin: 12px 0;
+  padding: 16px;
+  border-radius: 8px;
+  background: #1a5fb4;
+  color: white;
+  text-align: center;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* A wide screen: keep everything in one readable column in the middle. */
+@media (min-width: 700px) {
+  body {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 32px 16px;
+  }
+}
